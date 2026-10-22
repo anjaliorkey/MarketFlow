@@ -1,0 +1,1676 @@
+
+/* =====================================
+   TOP INFORMATION BAR
+===================================== */
+
+.top-bar {
+    background: #050505;
+    border-bottom: 1px solid #9b7620;
+    padding: 10px 0;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.top-bar .row {
+    align-items: center;
+}
+
+.top-bar .col-md-3 {
+    border-right: 1px solid #777777;
+    padding: 5px 8px;
+    text-align: center;
+}
+
+.top-bar .col-md-3:last-child {
+    border-right: none;
+    color: #e8bd28;
+}
+
+
+/* FULL WIDTH CONTAINER */
+.container-fluid {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* REMOVE ROW SIDE GAPS */
+.top-bar .row,
+.customer-header .row {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* =====================================
+   MAIN HEADER
+===================================== */
+
+.customer-header {
+    background: #050505;
+    border-bottom: 1px solid #d4af37;
+    padding: 12px 0;
+}
+
+.customer-header .navbar {
+    padding: 0;
+}
+
+.customer-header .row {
+    margin: 0;
+}
+
+
+/* =====================================
+   LOGO / BRANDING
+===================================== */
+
+.market-brand {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-decoration: none;
+    gap: 10px;
+    position: relative;
+    left: 100px;
+}
+
+.market-logo {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
+
+.market-brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.market-brand-name {
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.market-white {
+    color: #ffffff;
+}
+
+.market-gold {
+    color: #d4af37;
+}
+
+.market-tagline {
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+
+/* =====================================
+   NAVIGATION MENU
+===================================== */
+
+.customer-header .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start !important;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.customer-header .navbar-nav .nav-link {
+    background-color: transparent;
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 9px 10px;
+    border-radius: 25px;
+    margin: 3px;
+    transition: 0.3s ease;
+}
+
+/* ACTIVE MENU */
+
+.customer-header .navbar-nav .nav-link.active {
+    background-color: #ffc107;
+    color: #171717 !important;
+}
+
+/* HOVER EFFECT */
+
+.customer-header .navbar-nav .nav-link:hover {
+    background-color: #ffc107;
+    color: #171717 !important;
+}
+
+
+/* =====================================
+   SEARCH BAR
+===================================== */
+
+.customer-header .search {
+    width: 80% !important;
+    display: flex;
+    align-items: center;
+}
+
+.customer-header .search input {
+    min-width: 0;
+    height: 40px;
+}
+
+.customer-header .search button {
+    white-space: nowrap;
+    height: 40px;
+}
+
+
+/* =====================================
+   CUSTOMER ACTIONS
+===================================== */
+
+.customer-header .col-lg-3 .d-flex {
+    gap: 12px !important;
+}
+
+.customer-header .col-lg-3 a {
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.customer-header .col-lg-3 a i {
+    margin-right: 3px;
+}
+
+.customer-header .col-lg-3 .btn {
+    padding: 7px 12px;
+}
+
+
+/* =====================================
+   MOBILE TOGGLE
+===================================== */
+
+.customer-header .navbar-toggler {
+    border-color: #d4af37;
+}
+
+.customer-header .navbar-toggler:focus {
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.3);
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .market-brand {
+        left: 0;
+    }
+
+    .market-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .market-brand-name {
+        font-size: 19px;
+    }
+
+    .market-tagline {
+        font-size: 9px;
+    }
+
+    .customer-header .navbar-nav .nav-link {
+        font-size: 12px;
+        padding: 7px 8px;
+        margin: 2px;
+    }
+
+    .customer-header .search {
+        width: 100% !important;
+    }
+
+    .customer-header .col-lg-3 .d-flex {
+        gap: 7px !important;
+    }
+
+    .customer-header .col-lg-3 a {
+        font-size: 11px;
+    }
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 767px) {
+
+    /* TOP BAR */
+
+    .top-bar {
+        font-size: 11px;
+        padding: 6px 0;
+    }
+
+    .top-bar .col-md-3 {
+        border-right: none;
+        border-bottom: 1px solid #333333;
+        padding: 6px;
+    }
+
+    .top-bar .col-md-3:last-child {
+        border-bottom: none;
+    }
+
+    /* LOGO */
+
+    .market-brand {
+        left: 0;
+        gap: 7px;
+    }
+
+    .market-logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    .market-brand-name {
+        font-size: 18px;
+    }
+
+    .market-tagline {
+        font-size: 9px;
+    }
+
+    /* NAVIGATION */
+
+    .customer-header .navbar-collapse {
+        width: 100%;
+        padding-top: 12px;
+    }
+
+    .customer-header .navbar-nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .customer-header .navbar-nav .nav-link {
+        display: block;
+        width: fit-content;
+    }
+
+    /* SEARCH */
+
+    .customer-header .search {
+        width: 100% !important;
+        margin-top: 8px;
+    }
+
+    /* CUSTOMER ACTIONS */
+
+    .customer-header .col-lg-3 .d-flex {
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+}
+
+
+
+
+/* =================================
+   MARKETFLOW PREMIUM HERO BANNER
+================================= */
+
+.marketflow-banner {
+    width: 100%;
+    background: #080808;
+    overflow: hidden;
+}
+
+.marketflow-banner .carousel-item {
+    min-height: 510px;
+    background:
+        radial-gradient(circle at 80% 50%, #302510 0%, transparent 35%),
+        linear-gradient(110deg, #050505, #15120b 70%, #080808);
+}
+
+.banner-slide {
+    min-height: 510px;
+    display: grid;
+    grid-template-columns: 52% 48%;
+    align-items: center;
+    padding: 55px 9%;
+    position: relative;
+}
+
+/* LEFT CONTENT */
+
+.banner-content {
+    position: relative;
+    z-index: 3;
+    max-width: 570px;
+}
+
+.banner-tag {
+    display: inline-block;
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.banner-content h1 {
+    color: #ffffff;
+    font-size: clamp(36px, 4vw, 54px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.banner-content h1 span {
+    display: block;
+    color: #d4af37;
+}
+
+.banner-content p {
+    color: #c4c4c4;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.banner-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.banner-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    background: linear-gradient(135deg, #f4d477, #c59a28);
+    color: #080808;
+    padding: 14px 25px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.banner-btn:hover {
+    background: #ffffff;
+    color: #000000;
+    transform: translateY(-3px);
+}
+
+.banner-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.banner-features span {
+    color: #bdbdbd;
+    font-size: 12px;
+}
+
+.banner-features i {
+    color: #d4af37;
+    margin-right: 6px;
+    font-size: 15px;
+}
+
+/* RIGHT IMAGE SHOWCASE */
+
+.banner-visual {
+    position: relative;
+    height: 370px;
+    width: 100%;
+    max-width: 520px;
+    margin-left: auto;
+}
+
+.banner-image-main {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 78%;
+    height: 320px;
+    overflow: hidden;
+    border: 1px solid rgba(212, 175, 55, 0.65);
+    border-radius: 12px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.banner-image-main img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.carousel-item.active .banner-image-main img {
+    transform: scale(1.04);
+}
+
+.banner-image-small {
+    position: absolute;
+    width: 145px;
+    height: 145px;
+    border: 4px solid #17130b;
+    border-radius: 12px;
+    overflow: hidden;
+    z-index: 2;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.banner-image-small img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-image-one {
+    bottom: 5px;
+    left: 0;
+}
+
+.banner-image-two {
+    top: 0;
+    right: 0;
+    width: 110px;
+    height: 110px;
+}
+
+.banner-gold-circle {
+    position: absolute;
+    width: 310px;
+    height: 310px;
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 50%;
+    top: 30px;
+    left: 80px;
+    z-index: 0;
+}
+
+/* SLIDER INDICATORS */
+
+.marketflow-banner .carousel-indicators {
+    justify-content: flex-start;
+    margin-left: 9%;
+    margin-right: 0;
+    bottom: 12px;
+    z-index: 5;
+}
+
+.marketflow-banner .carousel-indicators button {
+    width: 25px;
+    height: 4px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #777;
+    opacity: 1;
+    margin-right: 6px;
+}
+
+.marketflow-banner .carousel-indicators button.active {
+    width: 45px;
+    background: #d4af37;
+}
+
+/* SLIDER ARROWS */
+
+.marketflow-banner .carousel-control-prev,
+.marketflow-banner .carousel-control-next {
+    width: 5%;
+    opacity: 0.75;
+}
+
+.marketflow-banner .carousel-control-prev-icon,
+.marketflow-banner .carousel-control-next-icon {
+    background-color: rgba(212, 175, 55, 0.5);
+    border-radius: 50%;
+    padding: 18px;
+    background-size: 50%;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .banner-slide {
+        grid-template-columns: 50% 50%;
+        padding: 45px 6%;
+        min-height: 460px;
+    }
+
+    .marketflow-banner .carousel-item {
+        min-height: 460px;
+    }
+
+    .banner-content h1 {
+        font-size: 36px;
+    }
+
+    .banner-visual {
+        height: 320px;
+    }
+
+    .banner-image-main {
+        height: 270px;
+    }
+
+    .banner-image-small {
+        width: 110px;
+        height: 110px;
+    }
+
+    .banner-image-two {
+        width: 90px;
+        height: 90px;
+    }
+
+    .banner-gold-circle {
+        width: 240px;
+        height: 240px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .marketflow-banner .carousel-item {
+        min-height: 650px;
+    }
+
+    .banner-slide {
+        grid-template-columns: 1fr;
+        min-height: 650px;
+        padding: 45px 9% 60px;
+        text-align: center;
+    }
+
+    .banner-content {
+        max-width: 100%;
+        order: 1;
+    }
+
+    .banner-content h1 {
+        font-size: 34px;
+    }
+
+    .banner-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .banner-buttons {
+        justify-content: center;
+    }
+
+    .banner-features {
+        justify-content: center;
+        gap: 12px;
+        margin-top: 22px;
+    }
+
+    .banner-visual {
+        order: 2;
+        width: 100%;
+        height: 230px;
+        max-width: 380px;
+        margin: 15px auto 0;
+    }
+
+    .banner-image-main {
+        width: 75%;
+        height: 205px;
+        right: 10%;
+        top: 5px;
+    }
+
+    .banner-image-small {
+        width: 85px;
+        height: 85px;
+        bottom: 0;
+    }
+
+    .banner-image-two {
+        width: 75px;
+        height: 75px;
+    }
+
+    .banner-gold-circle {
+        width: 190px;
+        height: 190px;
+        left: 20%;
+        top: 10px;
+    }
+
+    .marketflow-banner .carousel-indicators {
+        justify-content: center;
+        margin-left: 0;
+        margin-right: 0;
+        bottom: 8px;
+    }
+
+    .marketflow-banner .carousel-control-prev,
+    .marketflow-banner .carousel-control-next {
+        width: 8%;
+    }
+}
+
+
+
+
+/* =================================
+   MARKETFLOW CATEGORY SECTION
+================================= */
+
+.market-category-section {
+    background: #0b0b0b;
+    padding: 65px 4%;
+}
+
+.category-container {
+    width: 100%;
+    max-width: 1600px;
+    margin: auto;
+}
+
+/* HEADING */
+
+.category-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.category-subtitle {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.category-heading h2 {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.category-heading h2 span {
+    color: #d4af37;
+}
+
+.category-heading p {
+    color: #999;
+    font-size: 14px;
+    margin: 0;
+}
+
+.category-view-all {
+    color: #d4af37;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.category-view-all:hover {
+    color: #ffffff;
+}
+
+/* CATEGORY CARD */
+
+.category-card {
+    display: block;
+    height: 100%;
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    transition: all 0.35s ease;
+}
+
+.category-card:hover {
+    border-color: #d4af37;
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(212, 175, 55, 0.12);
+}
+
+/* CATEGORY IMAGE */
+
+.category-image {
+    height: 165px;
+    overflow: hidden;
+}
+
+.category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.category-card:hover .category-image img {
+    transform: scale(1.08);
+}
+
+/* CATEGORY DETAILS */
+
+.category-info {
+    padding: 17px 10px;
+    text-align: center;
+}
+
+.category-info h5 {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.category-info span {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.category-info span i {
+    margin-left: 4px;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .market-category-section {
+        padding: 50px 3%;
+    }
+
+    .category-image {
+        height: 180px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+
+    .market-category-section {
+        padding: 40px 4%;
+    }
+
+    .category-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .category-heading h2 {
+        font-size: 27px;
+    }
+
+    .category-image {
+        height: 125px;
+    }
+
+    .category-info {
+        padding: 12px 5px;
+    }
+
+    .category-info h5 {
+        font-size: 13px;
+    }
+
+    .category-info span {
+        font-size: 10px;
+    }
+
+}
+
+
+
+/* =================================
+   MARKETFLOW SPECIAL DEALS
+================================= */
+
+.market-deals-section {
+    background: #080808;
+    padding: 65px 4%;
+}
+
+.deals-container {
+    max-width: 1600px;
+    margin: auto;
+}
+
+/* HEADING */
+
+.deals-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.deals-subtitle {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.deals-heading h2 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.deals-heading h2 span {
+    color: #d4af37;
+}
+
+.deals-heading p {
+    color: #999;
+    font-size: 14px;
+    margin: 0;
+}
+
+.deals-view-all {
+    color: #d4af37;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* DEAL CARD */
+
+.deal-card {
+    height: 340px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #35302a;
+    border-radius: 12px;
+    background: #151515;
+}
+
+.deal-card > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.deal-card:hover > img {
+    transform: scale(1.08);
+}
+
+/* OVERLAY */
+
+.deal-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.92),
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.08)
+    );
+}
+
+/* CONTENT */
+
+.deal-content {
+    position: absolute;
+    top: 50%;
+    left: 7%;
+    transform: translateY(-50%);
+    max-width: 70%;
+}
+
+.deal-tag {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.deal-content h3 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.deal-content p {
+    color: #ddd;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.deal-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 20px;
+    background: #d4af37;
+    color: #080808;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.deal-btn:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* TABLET & MOBILE */
+
+@media (max-width: 767px) {
+
+    .market-deals-section {
+        padding: 45px 4%;
+    }
+
+    .deals-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .deals-heading h2 {
+        font-size: 27px;
+    }
+
+    .deal-card {
+        height: 290px;
+    }
+
+    .deal-content h3 {
+        font-size: 26px;
+    }
+
+    .deal-content p {
+        font-size: 12px;
+    }
+
+}
+
+
+
+/* =================================
+   MARKETFLOW BEST SELLERS
+================================= */
+
+.market-products-section {
+    background: #101010;
+    padding: 65px 4%;
+}
+
+.products-container {
+    max-width: 1600px;
+    margin: auto;
+}
+
+/* HEADING */
+
+.products-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.products-subtitle {
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.products-heading h2 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+.products-heading h2 span {
+    color: #d4af37;
+}
+
+.products-heading p {
+    color: #999;
+    font-size: 14px;
+    margin: 0;
+}
+
+.products-view-all {
+    color: #d4af37;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* PRODUCT CARD */
+
+.market-product-card {
+    background: #191919;
+    border: 1px solid #303030;
+    border-radius: 9px;
+    overflow: hidden;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.market-product-card:hover {
+    border-color: #d4af37;
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.10);
+}
+
+
+
+/* =================================
+   MARKETFLOW ALL PRODUCTS
+================================= */
+
+.all-products-section {
+    background: #0b0b0b;
+    padding: 20px 4% 35px;
+    margin: 0;
+}
+
+.all-products-container {
+    max-width: 1600px;
+    margin: auto;
+}
+
+/* HEADING */
+
+.all-products-heading {
+    margin-bottom: 20px;
+}
+
+.all-products-heading span {
+    color: #d4af37;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.all-products-heading h2 {
+    color: #fff;
+    font-size: 25px;
+    font-weight: 700;
+    margin: 5px 0 0;
+}
+
+.all-products-heading h2 strong {
+    color: #d4af37;
+}
+
+/* PRODUCT CARD */
+
+.all-product-card {
+    height: 100%;
+    background: #171717;
+    border: 1px solid #303030;
+    border-radius: 7px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.all-product-card:hover {
+    border-color: #d4af37;
+    transform: translateY(-4px);
+}
+
+/* PRODUCT IMAGE */
+
+.all-product-image {
+    height: 155px;
+    position: relative;
+    overflow: hidden;
+    background: #222;
+}
+
+.all-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.all-product-card:hover .all-product-image img {
+    transform: scale(1.06);
+}
+
+.all-product-discount {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 2;
+    background: #d4af37;
+    color: #080808;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 6px;
+    border-radius: 3px;
+}
+
+.all-wishlist {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 2;
+    width: 27px;
+    height: 27px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    font-size: 13px;
+}
+
+/* PRODUCT DETAILS */
+
+.all-product-info {
+    padding: 11px 10px;
+}
+
+.all-product-info small {
+    color: #d4af37;
+    font-size: 10px;
+}
+
+.all-product-info h6 {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 5px 0;
+    min-height: 29px;
+}
+
+.all-product-rating {
+    color: #d4af37;
+    font-size: 10px;
+    margin-bottom: 7px;
+}
+
+.all-product-price {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.all-product-price del {
+    color: #888;
+    font-size: 10px;
+    font-weight: 400;
+    margin-left: 3px;
+}
+
+/* CART BUTTON */
+
+.all-cart-btn {
+    width: 100%;
+    padding: 7px 3px;
+    border: 1px solid #d4af37;
+    border-radius: 3px;
+    background: transparent;
+    color: #d4af37;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.all-cart-btn:hover {
+    background: #d4af37;
+    color: #080808;
+}
+
+/* VIEW ALL */
+
+.all-products-footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.all-products-view-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 25px;
+    border: 1px solid #d4af37;
+    border-radius: 4px;
+    color: #d4af37;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.all-products-view-btn:hover {
+    background: #d4af37;
+    color: #080808;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+    .all-product-image {
+        height: 165px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+
+    .all-products-section {
+        padding: 15px 3% 30px;
+    }
+
+    .all-products-heading h2 {
+        font-size: 22px;
+    }
+
+    .all-product-image {
+        height: 135px;
+    }
+
+    .all-product-info {
+        padding: 9px 7px;
+    }
+
+    .all-product-info h6 {
+        font-size: 11px;
+    }
+
+    .all-product-price {
+        font-size: 12px;
+    }
+
+    .all-product-price del {
+        font-size: 9px;
+    }
+}
+
+
+
+/* =================================
+   MARKETFLOW FOOTER
+================================= */
+
+.market-footer {
+    background: #050505;
+    color: #fff;
+    border-top: 1px solid #a98220;
+}
+
+/* FOOTER MAIN */
+
+.footer-main {
+    padding: 55px 4% 40px;
+}
+
+/* BRAND */
+
+.footer-brand img {
+    width: 220px;
+    max-width: 100%;
+    height: 75px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.footer-brand p {
+    color: #d4af37;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.footer-brand .footer-description {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 350px;
+    margin-top: 15px;
+}
+
+/* FOOTER HEADINGS */
+
+.market-footer h5 {
+    color: #d4af37;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* FOOTER LINKS */
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #aaa;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #d4af37;
+    padding-left: 5px;
+}
+
+/* SOCIAL ICONS */
+
+.footer-social {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.footer-social a {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #171717;
+    border: 1px solid #444;
+    border-radius: 50%;
+    color: #d4af37;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background: #d4af37;
+    color: #050505;
+    border-color: #d4af37;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    border-top: 1px solid #292929;
+    padding: 17px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-bottom p {
+    color: #999;
+    font-size: 12px;
+    margin: 0;
+}
+
+.footer-bottom strong {
+    color: #d4af37;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .footer-main {
+        padding: 35px 4% 25px;
+    }
+
+    .footer-brand img {
+        width: 190px;
+        height: 65px;
+    }
+
+    .market-footer h5 {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .footer-links li {
+        margin-bottom: 10px;
+    }
+
+    .footer-links a {
+        font-size: 12px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 10px;
+    }
+}
+
+ 
+
+
+
+
+/* IMAGE */
+
+.product-image {
+    height: 235px;
+    position: relative;
+    background: #222;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.market-product-card:hover .product-image img {
+    transform: scale(1.07);
+}
+
+.product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #d4af37;
+    color: #080808;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 10px;
+    border-radius: 3px;
+    z-index: 2;
+}
+
+.product-wishlist {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background: #080808;
+    color: #fff;
+    z-index: 2;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-wishlist:hover {
+    background: #d4af37;
+    color: #080808;
+}
+
+/* PRODUCT DETAILS */
+
+.product-details {
+    padding: 17px;
+}
+
+.product-category {
+    color: #d4af37;
+    font-size: 11px;
+}
+
+.product-details h5 {
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 8px 0;
+    min-height: 36px;
+}
+
+/* RATING */
+
+.product-rating {
+    color: #d4af37;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.product-rating span {
+    color: #aaa;
+    margin-left: 4px;
+}
+
+/* PRICE */
+
+.product-price {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 15px;
+}
+
+.product-price strong {
+    color: #fff;
+    font-size: 17px;
+}
+
+.product-price del {
+    color: #888;
+    font-size: 11px;
+}
+
+.product-price span {
+    color: #63c58b;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* ADD TO CART */
+
+.add-cart-btn {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d4af37;
+    background: transparent;
+    color: #d4af37;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 4px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.add-cart-btn:hover {
+    background: #d4af37;
+    color: #080808;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .product-image {
+        height: 200px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+
+    .market-products-section {
+        padding: 40px 4%;
+    }
+
+    .products-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .products-heading h2 {
+        font-size: 27px;
+    }
+
+    .product-image {
+        height: 145px;
+    }
+
+    .product-details {
+        padding: 10px;
+    }
+
+    .product-details h5 {
+        font-size: 12px;
+    }
+
+    .product-price {
+        gap: 5px;
+    }
+
+    .product-price strong {
+        font-size: 14px;
+    }
+
+    .product-price span {
+        font-size: 9px;
+    }
+
+}

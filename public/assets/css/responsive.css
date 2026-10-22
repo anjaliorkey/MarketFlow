@@ -1,0 +1,19 @@
+@media (max-width: 767px) {
+    .market-logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    .market-brand-name {
+        font-size: 18px;
+    }
+
+    .market-tagline {
+        font-size: 8px;
+    }
+
+     .market-brand {
+        left: 0;
+        justify-content: center;
+    }
+}
