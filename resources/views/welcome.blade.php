@@ -64,7 +64,6 @@
                         </a>
                     </div>
                 </div>
-
                 <!-- Login -->
                 <div class="col-md-4">
                     <div class="option-card">
@@ -73,7 +72,7 @@
                         <p class="text-secondary">
                             Already have an account? Login to continue.
                         </p>
-                        <a href="#" class="btn btn-gold">
+                        <a href="{{ route('auth.common-login') }}" class="btn btn-gold">
                             Login
                         </a>
                     </div>

@@ -1,0 +1,144 @@
+/* ================= TABLET RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+    /* Sidebar */
+    .admin-sidebar {
+        width: 220px;
+        padding: 20px 12px;
+    }
+
+    .admin-main {
+        margin-left: 220px;
+        width: calc(100% - 220px);
+    }
+
+    .admin-logo img {
+        max-width: 170px;
+    }
+
+    /* Navbar */
+    .admin-navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar-left h4 {
+        font-size: 18px;
+    }
+
+    .navbar-right {
+        gap: 15px;
+    }
+
+    /* Dashboard */
+    .admin-content {
+        padding: 20px;
+    }
+
+    .dashboard-card {
+        padding: 18px;
+    }
+
+    .recent-orders {
+        padding: 18px;
+    }
+}
+
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 767px) {
+
+    /* Sidebar */
+    .admin-sidebar {
+        width: 70px;
+        padding: 15px 8px;
+    }
+
+    .admin-logo img {
+        width: 55px;
+        height: 45px;
+    }
+
+    .admin-logo p {
+        display: none;
+    }
+
+    .sidebar-menu li a,
+    .sidebar-logout a {
+        justify-content: center;
+        padding: 12px 5px;
+    }
+
+    .sidebar-menu li a span,
+    .sidebar-logout a span {
+        display: none;
+    }
+
+    .sidebar-menu li a i,
+    .sidebar-logout a i {
+        font-size: 20px;
+    }
+
+    /* Main Content */
+    .admin-main {
+        margin-left: 70px;
+        width: calc(100% - 70px);
+    }
+
+    /* Navbar */
+    .admin-navbar {
+        padding: 12px;
+        min-height: 75px;
+    }
+
+    .navbar-left h4 {
+        font-size: 16px;
+    }
+
+    .navbar-left p {
+        font-size: 10px;
+    }
+
+    .navbar-right {
+        gap: 12px;
+    }
+
+    .admin-info {
+        display: none;
+    }
+
+    .admin-avatar {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+
+    /* Dashboard */
+    .admin-content {
+        padding: 15px;
+    }
+
+    .admin-content h2 {
+        font-size: 20px;
+    }
+
+    .dashboard-card {
+        min-height: 140px;
+        padding: 15px;
+    }
+
+    .dashboard-card h3 {
+        font-size: 23px;
+    }
+
+    .recent-orders {
+        padding: 15px;
+        margin-top: 25px;
+    }
+
+    .section-heading h4 {
+        font-size: 16px;
+    }
+}

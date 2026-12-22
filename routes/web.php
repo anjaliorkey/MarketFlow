@@ -1,13 +1,65 @@
+
 <?php
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\CustomerController;
+use App\Http\Controllers\Auth\RegisterController;
+use App\Http\Controllers\Auth\LoginController;
+use App\Http\Controllers\Auth\VendorController;
+use App\Http\Controllers\Admin\VendorApprovalController;
+
+use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\vendor\VendorDashboardController;
 
 Route::get('/', function () {
     return view('welcome');
 });
 
+// Customer Registration Page
+Route::get('/customer/register', [RegisterController::class, 'index'])->name('auth.customer-register');
+Route::post('/register', [RegisterController::class, 'store'])->name('register.store');
+
+// Common Login Page
+Route::get('/login', [LoginController::class, 'index'])->name('auth.common-login');
+Route::post('/login', [LoginController::class, 'store'])->name('login.store');
 
 
+// vendor Registration Page
+Route::get('/vendor/register', [VendorController::class, 'index'])->name('auth.vendor-register');
+Route::post('/vendor-register', [VendorController::class, 'store'])->name('vendor-register.store');
+
+// CUSTOMER ROUTES
+// Public Customer Home Page
 Route::get('/customer/home', [CustomerController::class, 'index'])
     ->name('customer.home');
+
+// Route::middleware(['role:customer'])->group(function () {
+
+//     Route::get('/customer/home', [CustomerController::class, 'index'])->name('customer.home');
+
+// });
+
+// ADMIN ROUTES
+Route::middleware(['role:admin'])->group(function () {
+
+    Route::get('/admin/vendors/pending', [VendorApprovalController::class, 'index'])->name('admin.vendors.pending');
+
+    Route::get('/admin/dashboard', [DashboardController::class, 'index'])->name('admin.dashboard');
+
+    Route::post('/admin/vendors/{id}/approve', [VendorApprovalController::class, 'approve'])->name('admin.vendors.approve');
+    Route::post('/admin/vendors/{id}/reject', [VendorApprovalController::class, 'reject'])->name('admin.vendors.reject');
+
+});
+
+
+// VENDOR ROUTES
+Route::middleware(['role:vendor', 'vendor.approved'])->group(function () {
+
+    Route::get('/vendor/dashboard', [VendorDashboardController::class, 'index'])
+        ->name('vendor.dashboard');
+
+});
+
+
+Route::post('/logout', [LoginController::class, 'logout'])
+    ->name('logout');

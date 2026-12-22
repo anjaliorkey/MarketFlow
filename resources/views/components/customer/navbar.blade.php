@@ -156,31 +156,54 @@
 
 
                 <!-- 3 COLUMNS: CUSTOMER ACTIONS -->
-                <div class="col-lg-3">
+                
+<!-- 3 COLUMNS: CUSTOMER ACTIONS -->
+<div class="col-lg-3">
 
-                    <div class="d-flex justify-content-lg-end justify-content-center align-items-center gap-3 mt-3 mt-lg-0 flex-wrap">
+    <div class="d-flex justify-content-lg-end justify-content-center align-items-center gap-3 mt-3 mt-lg-0 flex-wrap">
 
-                        <a href="#" class="text-white text-decoration-none">
-                            <i class="bi bi-heart"></i>
-                            Wishlist
-                        </a>
+        <a href="#" class="text-white text-decoration-none">
+            <i class="bi bi-heart"></i>
+            Wishlist
+        </a>
 
-                        <a href="#" class="text-white text-decoration-none">
-                            <i class="bi bi-cart3"></i>
-                            Cart
-                        </a>
+        <a href="#" class="text-white text-decoration-none">
+            <i class="bi bi-cart3"></i>
+            Cart
+        </a>
 
-                        <a href="#" class="btn btn-outline-warning btn-sm">
-                            Login
-                        </a>
+        @auth
 
-                        <a href="#" class="btn btn-warning btn-sm">
-                            Register
-                        </a>
+            <!-- LOGOUT -->
+            <form action="{{ route('logout') }}" method="POST">
+                @csrf
 
-                    </div>
+                <button type="submit" class="btn btn-outline-warning btn-sm">
+                    <i class="bi bi-box-arrow-right"></i>
+                    Logout
+                </button>
+            </form>
 
-                </div>
+        @else
+
+            <!-- LOGIN -->
+            <a href="{{ route('auth.common-login') }}"
+               class="btn btn-outline-warning btn-sm">
+                Login
+            </a>
+
+            <!-- REGISTER -->
+            <a href="{{ route('auth.customer-register') }}"
+               class="btn btn-warning btn-sm">
+                Register
+            </a>
+
+        @endauth
+
+    </div>
+
+</div>
+
 
             </div>
 

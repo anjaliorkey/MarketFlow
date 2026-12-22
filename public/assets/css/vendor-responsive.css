@@ -1,0 +1,134 @@
+/* ================= TABLET RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+    .vendor-sidebar {
+        width: 220px;
+        padding: 20px 12px;
+    }
+
+    .vendor-main {
+        margin-left: 220px;
+        width: calc(100% - 220px);
+    }
+
+    .vendor-logo img {
+        max-width: 170px;
+    }
+
+    .vendor-navbar {
+        padding: 15px 20px;
+    }
+
+    .vendor-navbar-left h4 {
+        font-size: 18px;
+    }
+
+    .vendor-navbar-right {
+        gap: 15px;
+    }
+
+    .vendor-content {
+        padding: 20px;
+    }
+}
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 767px) {
+
+    /* Sidebar */
+    .vendor-sidebar {
+        width: 70px;
+        padding: 15px 8px;
+    }
+
+    .vendor-logo img {
+        width: 55px;
+        height: 45px;
+    }
+
+    .vendor-logo p {
+        display: none;
+    }
+
+  /* VENDOR SIDEBAR LOGOUT */
+
+.vendor-sidebar-logout {
+    border-top: 1px solid #38301c;
+    padding: 15px 20px 0;
+}
+
+.vendor-sidebar-logout form {
+    width: 100%;
+}
+
+.vendor-sidebar-logout button {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    padding: 12px 15px;
+    background: transparent;
+    border: none;
+    border-radius: 5px;
+    color: #d4af37;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.vendor-sidebar-logout button i {
+    font-size: 18px;
+}
+
+.vendor-sidebar-logout button:hover {
+    background: #d4af37;
+    color: #111111;
+}
+
+    /* Main Content */
+    .vendor-main {
+        margin-left: 70px;
+        width: calc(100% - 70px);
+    }
+
+    /* Navbar */
+    .vendor-navbar {
+        padding: 12px;
+        min-height: 75px;
+    }
+
+    .vendor-navbar-left h4 {
+        font-size: 16px;
+    }
+
+    .vendor-navbar-left p {
+        font-size: 10px;
+    }
+
+    .vendor-navbar-right {
+        gap: 12px;
+    }
+
+    .vendor-info {
+        display: none;
+    }
+
+    .vendor-avatar {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+
+    /* Dashboard */
+    .vendor-content {
+        padding: 15px;
+    }
+
+    .vendor-content h2 {
+        font-size: 20px;
+    }
+}

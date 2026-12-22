@@ -1,0 +1,262 @@
+/* ================= VENDOR SIDEBAR ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: #ffffff;
+}
+
+.vendor-sidebar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #171717;
+    border-right: 1px solid #38301c;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 15px;
+    z-index: 1000;
+}
+
+.vendor-logo {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #38301c;
+}
+
+.vendor-logo img {
+    width: 190px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.vendor-logo p {
+    color: #d4af37;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.vendor-sidebar-menu {
+    list-style: none;
+    padding: 20px 0;
+    margin: 0;
+    flex: 1;
+}
+
+.vendor-sidebar-menu li {
+    margin-bottom: 8px;
+}
+
+.vendor-sidebar-menu li a,
+.vendor-sidebar-logout a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 12px 15px;
+    color: #bdbdbd;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.vendor-sidebar-menu li a i,
+.vendor-sidebar-logout a i {
+    font-size: 18px;
+}
+
+.vendor-sidebar-menu li a:hover,
+.vendor-sidebar-menu li a.active {
+    background: #d4af37;
+    color: #111111;
+}
+
+.vendor-sidebar-logout {
+    border-top: 1px solid #38301c;
+    padding-top: 15px;
+}
+
+.vendor-sidebar-logout a {
+    color: #d4af37;
+}
+
+.vendor-sidebar-logout a:hover {
+    background: #d4af37;
+    color: #111111;
+}
+
+
+
+
+/* ================= VENDOR MAIN CONTENT ================= */
+
+.vendor-main {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+/* ================= VENDOR NAVBAR ================= */
+
+.vendor-navbar {
+    min-height: 85px;
+    background: #171717;
+    border-bottom: 1px solid #38301c;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.vendor-navbar-left h4 {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.vendor-navbar-left p {
+    color: #999999;
+    font-size: 12px;
+    margin: 0;
+}
+
+.vendor-navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.vendor-notification {
+    color: #d4af37;
+    font-size: 20px;
+    position: relative;
+    text-decoration: none;
+}
+
+.vendor-notification-count {
+    position: absolute;
+    top: -7px;
+    right: -9px;
+    background: #dc3545;
+    color: #ffffff;
+    font-size: 9px;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.vendor-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.vendor-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #d4af37;
+    color: #111111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.vendor-info h6 {
+    color: #ffffff;
+    font-size: 13px;
+    margin: 0 0 3px;
+}
+
+.vendor-info span {
+    color: #999999;
+    font-size: 11px;
+}
+
+
+/* ================= VENDOR DASHBOARD CONTENT ================= */
+
+.vendor-content {
+    width: 100%;
+    padding: 30px;
+} 
+
+.vendor-content h2 {
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.vendor-content p {
+    color: #999999;
+    font-size: 14px;
+}
+
+.vendor-logout-btn {
+    background: transparent;
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 8px 14px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.vendor-logout-btn:hover {
+    background: #d4af37;
+    color: #111;
+}
+
+/* VENDOR SIDEBAR LOGOUT */
+
+.vendor-sidebar-logout {
+    border-top: 1px solid #38301c;
+    padding: 15px 20px 0;
+}
+
+.vendor-sidebar-logout form {
+    width: 100%;
+}
+
+.vendor-sidebar-logout button {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    padding: 12px 15px;
+    background: transparent;
+    border: none;
+    border-radius: 5px;
+    color: #d4af37;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.vendor-sidebar-logout button i {
+    font-size: 18px;
+}
+
+.vendor-sidebar-logout button:hover {
+    background: #d4af37;
+    color: #111111;
+}

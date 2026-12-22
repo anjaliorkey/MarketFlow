@@ -1,5 +1,5 @@
 
-@extends('layout.customer')
+@extends('layouts.customer')
 
 @section('title', 'MarketFlow - Your Marketplace, Your Choice')
 
