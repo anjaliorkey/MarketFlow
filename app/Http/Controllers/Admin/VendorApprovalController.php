@@ -20,6 +20,44 @@ class VendorApprovalController extends Controller
         return view('admin.vendors.index', compact('vendors'));
     }
 
+
+public function allVendors()
+{
+    $vendors = Vendor::with('user')
+        ->whereHas('user', function ($query) {
+            $query->where('role', 'vendor');
+        })
+        ->latest()
+        ->get();
+
+    return view('admin.vendors.all-vendors', compact('vendors'));
+}
+
+
+public function rejectedVendors()
+{
+    $vendors = Vendor::with('user')
+        ->whereHas('user', function ($query) {
+            $query->where('vendor_status', 'rejected');
+        })
+        ->latest()
+        ->get();
+
+    return view('admin.vendors.rejected-vendors', compact('vendors'));
+}
+
+public function approvedVendors()
+{
+    $vendors = Vendor::with('user')
+        ->whereHas('user', function ($query) {
+            $query->where('vendor_status', 'approved');
+        })
+        ->latest()
+        ->get();
+
+    return view('admin.vendors.approved-vendors', compact('vendors'));
+}
+
      
 public function approve($id)
 {

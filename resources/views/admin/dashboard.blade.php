@@ -18,31 +18,63 @@
                         <i class="bi bi-people-fill"></i>
                     </div>
                     <h6>Total Customers</h6>
-                    <h3>120</h3>
+                    <h3>{{ $totalCustomers }}</h3>
                 </div>
             </div>
 
-            <!-- Total Vendors -->
-            <div class="col-md-6 col-xl-3">
-                <div class="dashboard-card">
-                    <div class="dashboard-card-icon">
-                        <i class="bi bi-shop"></i>
-                    </div>
-                    <h6>Total Vendors</h6>
-                    <h3>35</h3>
-                </div>
-            </div>
+        <!-- Total Vendors -->
+<div class="col-md-6 col-xl-3">
 
+    <a href="{{ route('admin.vendors.index') }}"
+       class="dashboard-card d-block text-decoration-none">
+
+        <div class="dashboard-card-icon">
+            <i class="bi bi-shop"></i>
+        </div>
+
+        <h6>Total Vendors</h6>
+        <h3>{{ $totalVendors }}</h3>
+
+    </a>
+
+</div>
+
+            
             <!-- Pending Vendors -->
-            <div class="col-md-6 col-xl-3">
-                <div class="dashboard-card">
-                    <div class="dashboard-card-icon">
-                        <i class="bi bi-person-check-fill"></i>
-                    </div>
-                    <h6>Pending Approvals</h6>
-                    <h3>8</h3>
-                </div>
-            </div>
+<div class="col-md-6 col-xl-3">
+
+    <a href="{{ route('admin.vendors.pending') }}"
+       class="dashboard-card d-block text-decoration-none">
+
+        <div class="dashboard-card-icon">
+            <i class="bi bi-person-check-fill"></i>
+        </div>
+
+        <h6>Pending Approvals</h6>
+        <h3>{{ $pendingVendors }}</h3>
+
+    </a>
+
+</div>
+
+
+<!-- Rejected Vendors -->
+<div class="col-md-6 col-xl-3">
+
+    <a href="{{ route('admin.vendors.rejected') }}"
+       class="dashboard-card d-block text-decoration-none">
+
+        <div class="dashboard-card-icon">
+            <i class="bi bi-person-x-fill"></i>
+        </div>
+
+        <h6>Rejected Vendors</h6>
+        <h3>{{ $rejectedVendors }}</h3>
+
+    </a>
+
+</div>
+
 
             <!-- Total Products -->
             <div class="col-md-6 col-xl-3">

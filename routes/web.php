@@ -57,16 +57,19 @@ Route::get('/reset-password/{token}', function (string $token) {
 Route::post('/reset-password', [ResetPasswordController::class, 'reset'])
     ->name('password.update');
 
+
 // ADMIN ROUTES
 Route::middleware(['role:admin'])->group(function () {
 
-    Route::get('/admin/vendors/pending', [VendorApprovalController::class, 'index'])->name('admin.vendors.pending');
-
     Route::get('/admin/dashboard', [DashboardController::class, 'index'])->name('admin.dashboard');
 
+    // VENDOR MANAGEMENT
+    Route::get('/admin/vendors', [VendorApprovalController::class, 'allVendors'])->name('admin.vendors.index');
+    Route::get('/admin/vendors/pending', [VendorApprovalController::class, 'index'])->name('admin.vendors.pending');
     Route::post('/admin/vendors/{id}/approve', [VendorApprovalController::class, 'approve'])->name('admin.vendors.approve');
     Route::post('/admin/vendors/{id}/reject', [VendorApprovalController::class, 'reject'])->name('admin.vendors.reject');
-
+    Route::get('/admin/vendors/rejected', [VendorApprovalController::class, 'rejectedVendors'])->name('admin.vendors.rejected');
+    Route::get('/admin/vendors/approved', [VendorApprovalController::class, 'approvedVendors'])->name('admin.vendors.approved');
 });
 
 

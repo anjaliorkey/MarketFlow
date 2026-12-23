@@ -127,7 +127,13 @@ body {
 
 /* ================= DASHBOARD OVERVIEW CARDS ================= */
 
+
+
 .dashboard-card {
+        display: block;
+cursor: pointer;
+    color: inherit;
+    text-decoration: none;
     background: #171717;
     border: 1px solid #38301c;
     border-radius: 10px;
@@ -166,6 +172,84 @@ body {
     font-size: 27px;
     font-weight: 700;
     margin: 0;
+}
+
+
+/* VENDOR MANAGEMENT DROPDOWN */
+
+.vendor-menu details summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    color: #aaaaaa;
+    cursor: pointer;
+    list-style: none;
+    transition: 0.3s ease;
+}
+
+.vendor-menu details summary::-webkit-details-marker {
+    display: none;
+}
+
+.vendor-menu details summary:hover {
+    color: #d4af37;
+}
+
+.vendor-menu .dropdown-arrow {
+    margin-left: auto;
+    font-size: 12px;
+    transition: transform 0.3s ease;
+}
+
+.vendor-menu details[open] .dropdown-arrow {
+    transform: rotate(180deg);
+}
+
+.vendor-submenu {
+    list-style: none;
+    padding: 5px 0 5px 42px;
+    margin: 0;
+}
+
+.vendor-submenu li a {
+    display: block;
+    padding: 9px 10px;
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.vendor-submenu li a:hover,
+.vendor-submenu li a.active {
+    color: #d4af37;
+}
+
+
+/* VENDOR DROPDOWN SUBMENU */
+
+.vendor-submenu {
+    border-radius: 8px;
+    padding: 8px 0 8px 15px;
+    margin: 5px 10px 10px;
+}
+
+.vendor-submenu li a {
+    color: #d4af37 !important;
+    display: block;
+    padding: 10px 12px;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.vendor-submenu li a:hover {
+    color: #ffffff !important;
+}
+
+.vendor-submenu li a.active {
+    color: #ffd700 !important;
 }
 
 
