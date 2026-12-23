@@ -7,7 +7,8 @@ use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\VendorController;
 use App\Http\Controllers\Admin\VendorApprovalController;
-
+use App\Http\Controllers\Auth\ForgotPasswordController;
+use App\Http\Controllers\Auth\ResetPasswordController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\vendor\VendorDashboardController;
 
@@ -38,6 +39,23 @@ Route::get('/customer/home', [CustomerController::class, 'index'])
 //     Route::get('/customer/home', [CustomerController::class, 'index'])->name('customer.home');
 
 // });
+
+
+// FORGOT PASSWORD
+Route::get('/forgot-password', [ForgotPasswordController::class, 'showForgotPasswordForm'])
+    ->name('password.request');
+
+Route::post('/forgot-password', [ForgotPasswordController::class, 'sendResetLinkEmail'])
+    ->name('password.email');
+
+// RESET PASSWORD
+Route::get('/reset-password/{token}', function (string $token) {
+    return view('auth.reset-password', ['token' => $token]);
+})->name('password.reset');
+
+// UPDATE PASSWORD
+Route::post('/reset-password', [ResetPasswordController::class, 'reset'])
+    ->name('password.update');
 
 // ADMIN ROUTES
 Route::middleware(['role:admin'])->group(function () {
