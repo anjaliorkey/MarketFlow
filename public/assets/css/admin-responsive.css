@@ -42,8 +42,21 @@
     .recent-orders {
         padding: 18px;
     }
+
+    .dashboard-stats-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
+
+
+/* MOBILE */
+@media (max-width: 575px) {
+    .dashboard-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
 
 
 /* ================= MOBILE RESPONSIVE ================= */

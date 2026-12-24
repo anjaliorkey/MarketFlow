@@ -21,15 +21,16 @@
                 <span>Dashboard</span>
             </a>
         </li>
+<!-- CUSTOMERS -->
+<li>
+    <a href="{{ route('admin.customers.index') }}"
+       class="{{ request()->routeIs('admin.customers.index') ? 'active' : '' }}">
 
-        <!-- CUSTOMERS -->
-        <li>
-            <a href="#">
-                <i class="bi bi-people-fill"></i>
-                <span>Customers</span>
-            </a>
-        </li>
+        <i class="bi bi-people-fill"></i>
+        <span>Customers</span>
 
+    </a>
+</li>
         <!-- VENDOR MANAGEMENT DROPDOWN -->
         <li class="vendor-menu">
 

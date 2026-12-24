@@ -11,7 +11,7 @@ use App\Http\Controllers\Auth\ForgotPasswordController;
 use App\Http\Controllers\Auth\ResetPasswordController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\vendor\VendorDashboardController;
-
+use App\Http\Controllers\Admin\CustomerManagementController;
 Route::get('/', function () {
     return view('welcome');
 });
@@ -70,6 +70,8 @@ Route::middleware(['role:admin'])->group(function () {
     Route::post('/admin/vendors/{id}/reject', [VendorApprovalController::class, 'reject'])->name('admin.vendors.reject');
     Route::get('/admin/vendors/rejected', [VendorApprovalController::class, 'rejectedVendors'])->name('admin.vendors.rejected');
     Route::get('/admin/vendors/approved', [VendorApprovalController::class, 'approvedVendors'])->name('admin.vendors.approved');
+    Route::get('/admin/customers', [CustomerManagementController::class, 'index'])->name('admin.customers.index');
+
 });
 
 
